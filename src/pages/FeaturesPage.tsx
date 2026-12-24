@@ -41,7 +41,7 @@ export const FeaturesPage: React.FC = () => {
               className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-5 py-2.5 text-xs font-bold text-slate-800 hover:border-blue-400 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
             >
               <Star className="h-4 w-4 text-amber-400" />
-              Rate LOG
+              Rate HUBA
             </button>
           </div>
         </motion.div>
@@ -80,7 +80,7 @@ export const FeaturesPage: React.FC = () => {
                 Next under Features
               </p>
               <h3 className="mt-1 text-xl font-bold text-[#0D1117] dark:text-white">
-                How to Use LOG
+                How to Use HUBA
               </h3>
               <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
                 Watch video walkthroughs, inspect real app screenshots, and read step-by-step setup
@@ -97,9 +97,9 @@ export const FeaturesPage: React.FC = () => {
           >
             <div>
               <p className="font-mono text-xs font-semibold uppercase text-[#2563EB]">Community</p>
-              <h3 className="mt-1 text-xl font-bold text-[#0D1117] dark:text-white">Rate LOG</h3>
+              <h3 className="mt-1 text-xl font-bold text-[#0D1117] dark:text-white">Rate HUBA</h3>
               <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-                Already using LOG? Share your star rating and help shape upcoming releases.
+                Already using HUBA? Share your star rating and help shape upcoming releases.
               </p>
             </div>
             <ArrowRight className="h-5 w-5 shrink-0 text-[#2563EB] transition-transform group-hover:translate-x-1" />

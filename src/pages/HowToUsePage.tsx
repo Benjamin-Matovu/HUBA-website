@@ -29,11 +29,11 @@ const VIDEO_TUTORIALS: VideoTutorial[] = [
     duration: '1:15',
     category: 'Getting Started',
     summary:
-      'Create your LOG account on the website, download the Android APK, install it safely, and sign in with the exact same account.',
+      'Create your HUBA account on the website, download the Android APK, install it safely, and sign in with the exact same account.',
     highlights: [
       'Sign up once on the website',
-      'Download LOG-v1.0.apk directly',
-      'Allow Install unknown apps & open LOG',
+      'Download HUBA-v1.0.apk directly',
+      'Allow Install unknown apps & open HUBA',
     ],
     gradient: 'from-[#040E26] via-[#0A2463] to-[#2563EB]',
   },
@@ -89,7 +89,7 @@ export const HowToUsePage: React.FC = () => {
             <span className="text-slate-400 dark:text-slate-500">&amp; Step-by-Step Guide.</span>
           </h1>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-            Everything you need to install LOG, understand every screen, and build a calm daily
+            Everything you need to install HUBA, understand every screen, and build a calm daily
             expense-logging habit in minutes.
           </p>
         </motion.div>
@@ -173,7 +173,7 @@ export const HowToUsePage: React.FC = () => {
               <div className="w-[260px] overflow-hidden rounded-[34px] border-[6px] border-[#0A0D12] bg-[#0A0D12] shadow-tactile sm:w-[280px]">
                 <img
                   src="/screenshots/log-dark.jpg"
-                  alt="LOG mobile app Dark Mode home screen"
+                  alt="HUBA mobile app Dark Mode home screen"
                   className="h-auto w-full object-cover"
                 />
               </div>
@@ -185,7 +185,7 @@ export const HowToUsePage: React.FC = () => {
                   Midnight Navy &amp; Obsidian Home
                 </h3>
                 <p className="mt-1 max-w-sm text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-                  See your total UGX balance, stacked LOG wallet card, Deposit/Withdraw shortcuts,
+                  See your total UGX balance, stacked HUBA wallet card, Deposit/Withdraw shortcuts,
                   and recent subscriptions in crisp high-contrast dark mode.
                 </p>
               </div>
@@ -196,7 +196,7 @@ export const HowToUsePage: React.FC = () => {
               <div className="w-[260px] overflow-hidden rounded-[34px] border-[6px] border-[#0A0D12] bg-[#0A0D12] shadow-tactile sm:w-[280px]">
                 <img
                   src="/screenshots/log-light.jpg"
-                  alt="LOG mobile app Light Mode home screen"
+                  alt="HUBA mobile app Light Mode home screen"
                   className="h-auto w-full object-cover"
                 />
               </div>
@@ -208,7 +208,7 @@ export const HowToUsePage: React.FC = () => {
                   Clean Daylight Interface
                 </h3>
                 <p className="mt-1 max-w-sm text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-                  Bright white transaction cards paired with LOG’s signature royal-blue balance
+                  Bright white transaction cards paired with HUBA’s signature royal-blue balance
                   header and floating pill navigation bar.
                 </p>
               </div>

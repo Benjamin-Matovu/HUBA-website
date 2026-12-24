@@ -133,9 +133,9 @@ export const HERO_WALLET_CARDS = [
   },
   {
     id: 'log-main',
-    label: 'LOG',
+    label: 'HUBA',
     tag: '.... 9286',
-    watermark: 'LOG',
+    watermark: 'HUBA',
     amount: 'UGX 1,401,000',
     bg: 'linear-gradient(145deg, #3B82F6 0%, #1D4ED8 60%, #0A2463 100%)',
     textColor: '#FFFFFF',
@@ -185,7 +185,7 @@ export const FEATURES = [
     title: 'Adaptive Light & Dark Mode',
     subtitle: 'Built for day and night',
     description:
-      'Switch seamlessly between deep midnight obsidian and crisp sunlit white while keeping LOG’s signature royal-cobalt balance header.',
+      'Switch seamlessly between deep midnight obsidian and crisp sunlit white while keeping HUBA’s signature royal-cobalt balance header.',
     accent: '#0EA5E9',
   },
   {
@@ -205,14 +205,14 @@ export const USAGE_STEPS: UsageStep[] = [
     subtitle: 'Direct APK or Launch Waitlist',
     description:
       'While we prepare for official Google Play Store and Apple App Store publication, Android users can grab our signed direct preview APK, and iOS users can join the priority launch list.',
-    tip: 'On Android, allow "Install from unknown sources" for your browser to install the LOG preview APK safely.',
+    tip: 'On Android, allow "Install from unknown sources" for your browser to install the HUBA preview APK safely.',
   },
   {
     code: '02',
     title: 'Set Your Currency & Starting Balance',
     subtitle: 'Ready in under 60 seconds',
     description:
-      'Open LOG, choose your primary currency (like UGX, USD, KES, or EUR), and enter your starting wallet balance—whether it’s cash, bank, or mobile money.',
+      'Open HUBA, choose your primary currency (like UGX, USD, KES, or EUR), and enter your starting wallet balance—whether it’s cash, bank, or mobile money.',
     tip: 'You can create separate cards for Main Balance, Savings, and Emergency Funds.',
   },
   {
@@ -281,24 +281,24 @@ export const INITIAL_REVIEWS: Review[] = [
 
 export const FAQS: FaqItem[] = [
   {
-    question: 'Why isn’t LOG on the Google Play Store or Apple App Store yet?',
+    question: 'Why isn’t HUBA on the Google Play Store or Apple App Store yet?',
     answer:
-      'We are an independent team and have already completed the core LOG mobile application. Store developer registration fees and publishing pipelines are our next milestone—until then, this website serves as our official home for guides, community ratings, support, and early access.',
+      'We are an independent team and have already completed the core HUBA mobile application. Store developer registration fees and publishing pipelines are our next milestone—until then, this website serves as our official home for guides, community ratings, support, and early access.',
   },
   {
-    question: 'Does LOG connect directly to my bank account or Mobile Money PIN?',
+    question: 'Does HUBA connect directly to my bank account or Mobile Money PIN?',
     answer:
-      'No! LOG never asks for your bank password, card CVV, or Mobile Money PIN. You log transactions manually in seconds—keeping your financial data 100% private and under your control.',
+      'No! HUBA never asks for your bank password, card CVV, or Mobile Money PIN. You log transactions manually in seconds—keeping your financial data 100% private and under your control.',
   },
   {
-    question: 'Is LOG free to use?',
+    question: 'Is HUBA free to use?',
     answer:
       'Yes, all core features—expense logging, deposits, withdrawals, transfers, subscription tracking, light & dark modes, and monthly insights—are completely free during early access.',
   },
   {
     question: 'Can I request a feature or report a bug directly?',
     answer:
-      'Absolutely. Use the Customer Care & Inquiry form below or leave a rating with your feedback. Every single message goes straight to the team building LOG.',
+      'Absolutely. Use the Customer Care & Inquiry form below or leave a rating with your feedback. Every single message goes straight to the team building HUBA.',
   },
 ];
 
@@ -307,33 +307,33 @@ export const LEGAL_CONTENT = {
   terms: [
     {
       heading: '1. Acceptance of Terms',
-      body: 'By accessing this website or using the LOG mobile application ("LOG", "the App"), you agree to these Terms and Conditions. If you do not agree with any part of these terms, please discontinue use of the App and website.',
+      body: 'By accessing this website or using the HUBA mobile application ("HUBA", "the App"), you agree to these Terms and Conditions. If you do not agree with any part of these terms, please discontinue use of the App and website.',
     },
     {
       heading: '2. Nature of the Service',
-      body: 'LOG is a personal expense-logging and financial organization tool designed to help you manually record income, expenses, transfers, and subscriptions. LOG is not a bank, licensed financial institution, payment processor, or certified financial advisor, and does not execute real-money transactions.',
+      body: 'HUBA is a personal expense-logging and financial organization tool designed to help you manually record income, expenses, transfers, and subscriptions. HUBA is not a bank, licensed financial institution, payment processor, or certified financial advisor, and does not execute real-money transactions.',
     },
     {
       heading: '3. Pre-Store & Early Access Distribution',
-      body: 'Prior to official availability on Google Play and the Apple App Store, LOG may be distributed as a direct early-access build. Features, layouts, and data formats may evolve as we improve stability. We recommend backing up important personal records periodically.',
+      body: 'Prior to official availability on Google Play and the Apple App Store, HUBA may be distributed as a direct early-access build. Features, layouts, and data formats may evolve as we improve stability. We recommend backing up important personal records periodically.',
     },
     {
       heading: '4. User Responsibilities',
-      body: 'You are solely responsible for the accuracy of the figures you enter into LOG and for financial decisions made using insights displayed by the App. Do not enter sensitive banking PINs, CVVs, or third-party passwords into notes or transaction labels.',
+      body: 'You are solely responsible for the accuracy of the figures you enter into HUBA and for financial decisions made using insights displayed by the App. Do not enter sensitive banking PINs, CVVs, or third-party passwords into notes or transaction labels.',
     },
     {
       heading: '5. Intellectual Property',
-      body: 'All LOG branding, interface designs, icons, code, and documentation on this website remain the intellectual property of the LOG team. You may not copy, resell, or redistribute the application without written permission.',
+      body: 'All HUBA branding, interface designs, icons, code, and documentation on this website remain the intellectual property of the HUBA team. You may not copy, resell, or redistribute the application without written permission.',
     },
     {
       heading: '6. Limitation of Liability',
-      body: 'LOG is provided "as is" and "as available" without warranties of any kind. To the maximum extent permitted by law, the LOG team shall not be liable for any indirect, incidental, or financial damages arising from your use or inability to use the App.',
+      body: 'HUBA is provided "as is" and "as available" without warranties of any kind. To the maximum extent permitted by law, the HUBA team shall not be liable for any indirect, incidental, or financial damages arising from your use or inability to use the App.',
     },
   ],
   privacy: [
     {
       heading: '1. Privacy-First Philosophy',
-      body: 'Your financial habits belong to you. LOG is built with a local-first mindset so your logged expenses, balances, and categories stay on your device rather than being sold to advertisers or data brokers.',
+      body: 'Your financial habits belong to you. HUBA is built with a local-first mindset so your logged expenses, balances, and categories stay on your device rather than being sold to advertisers or data brokers.',
     },
     {
       heading: '2. Information We Collect on This Website',
@@ -341,7 +341,7 @@ export const LEGAL_CONTENT = {
     },
     {
       heading: '3. Information Inside the Mobile App',
-      body: 'Transaction records, wallet names, and balance totals entered in LOG are stored locally on your device. LOG does not request access to your SMS inbox, bank credentials, or Mobile Money PINs.',
+      body: 'Transaction records, wallet names, and balance totals entered in HUBA are stored locally on your device. HUBA does not request access to your SMS inbox, bank credentials, or Mobile Money PINs.',
     },
     {
       heading: '4. Data Sharing & Third Parties',
@@ -349,11 +349,11 @@ export const LEGAL_CONTENT = {
     },
     {
       heading: '5. Your Controls & Deletion Rights',
-      body: 'You can clear your app data anytime directly from your phone settings, or request deletion of any website inquiry or published review by emailing support@logfinance.app.',
+      body: 'You can clear your app data anytime directly from your phone settings, or request deletion of any website inquiry or published review by emailing support@hubafinance.app.',
     },
     {
       heading: '6. Policy Updates & Contact',
-      body: 'As LOG launches on the Google Play Store and Apple App Store, we will update this Privacy Policy to reflect any new optional cloud-sync features. Questions? Reach us anytime at support@logfinance.app.',
+      body: 'As HUBA launches on the Google Play Store and Apple App Store, we will update this Privacy Policy to reflect any new optional cloud-sync features. Questions? Reach us anytime at support@hubafinance.app.',
     },
   ],
 };

@@ -4,7 +4,7 @@ import { CheckCircle2, ShieldCheck, BookOpen } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useRouter } from '../context/RouterContext';
 
-const APK_DOWNLOAD_URL = '/downloads/LOG-v1.0.apk';
+const APK_DOWNLOAD_URL = '/downloads/HUBA-v1.0.apk';
 
 export const DownloadPage: React.FC = () => {
   const { user } = useAuth();
@@ -29,12 +29,12 @@ export const DownloadPage: React.FC = () => {
               </div>
             )}
             <h1 className="font-display text-5xl font-black leading-[0.94] tracking-tight sm:text-6xl">
-              {user ? `Welcome, ${user.name}. Download LOG!` : 'Download LOG for Android'}
+              {user ? `Welcome, ${user.name}. Download HUBA!` : 'Download HUBA for Android'}
             </h1>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-blue-100/90">
               {user ? (
                 <>
-                  Install the Android APK below, then open LOG on your phone and sign in using{' '}
+                  Install the Android APK below, then open HUBA on your phone and sign in using{' '}
                   <strong className="text-white">{user.email}</strong>.
                 </>
               ) : (
@@ -54,7 +54,7 @@ export const DownloadPage: React.FC = () => {
                 </div>
                 <div>
                   <h2 className="text-lg font-bold text-[#0D1117] dark:text-white">
-                    LOG for Android (v1.0.0)
+                    HUBA for Android (v1.0.0)
                   </h2>
                   <p className="text-xs text-slate-600 dark:text-slate-300">
                     Direct APK · Android 8.0+ · Free download
@@ -64,7 +64,7 @@ export const DownloadPage: React.FC = () => {
 
               <a
                 href={APK_DOWNLOAD_URL}
-                download="LOG-v1.0.apk"
+                download="HUBA-v1.0.apk"
                 onClick={() => setDownloaded(true)}
                 className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-[#2563EB] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-blue-600/25 transition-all hover:bg-[#1D4ED8] sm:w-auto"
               >
@@ -86,7 +86,7 @@ export const DownloadPage: React.FC = () => {
                   <p className="font-bold">Download started!</p>
                   <p className="mt-0.5">
                     Tap the downloaded file on your phone, allow <strong>Install unknown apps</strong>
-                    , then open LOG{user ? ` and sign in with ${user.email}` : ''}.
+                    , then open HUBA{user ? ` and sign in with ${user.email}` : ''}.
                   </p>
                 </div>
               </motion.div>
@@ -98,7 +98,7 @@ export const DownloadPage: React.FC = () => {
                 {
                   step: '01',
                   title: 'Download APK',
-                  desc: 'Tap Download Android APK above to save LOG-v1.0.apk to your phone.',
+                  desc: 'Tap Download Android APK above to save HUBA-v1.0.apk to your phone.',
                 },
                 {
                   step: '02',
@@ -109,8 +109,8 @@ export const DownloadPage: React.FC = () => {
                   step: '03',
                   title: 'Sign In & Log',
                   desc: user
-                    ? `Open LOG and sign in with ${user.email} to start tracking expenses.`
-                    : 'Open LOG and sign in with the account you created on our Sign Up page.',
+                    ? `Open HUBA and sign in with ${user.email} to start tracking expenses.`
+                    : 'Open HUBA and sign in with the account you created on our Sign Up page.',
                 },
               ].map((item) => (
                 <div
@@ -131,7 +131,7 @@ export const DownloadPage: React.FC = () => {
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-5 text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
               <span className="inline-flex items-center gap-1.5">
                 <ShieldCheck className="h-4 w-4 text-emerald-500" />
-                Verified direct build from the LOG team
+                Verified direct build from the HUBA team
               </span>
               <button
                 type="button"

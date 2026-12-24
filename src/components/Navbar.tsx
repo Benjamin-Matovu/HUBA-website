@@ -28,7 +28,7 @@ const FEATURE_DROPDOWN_ITEMS: {
 }[] = [
   {
     label: 'All Features',
-    desc: 'Explore everything LOG can do',
+    desc: 'Explore everything HUBA can do',
     to: '/features',
     icon: Sparkles,
   },
@@ -39,7 +39,7 @@ const FEATURE_DROPDOWN_ITEMS: {
     icon: BookOpen,
   },
   {
-    label: 'Rate LOG',
+    label: 'Rate HUBA',
     desc: 'Share feedback & community reviews',
     to: '/rate',
     icon: Star,
@@ -111,7 +111,7 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, onToggleDark }) => {
             </svg>
           </motion.span>
           <span className="font-display text-2xl font-black italic tracking-tight text-[#0D1117] dark:text-white">
-            LOG
+            HUBA
           </span>
         </button>
 

@@ -25,7 +25,7 @@ export const UsageGuideSection: React.FC = () => {
             </h2>
           </div>
           <p className="max-w-sm text-sm text-slate-600 dark:text-slate-400">
-            No complex onboarding or bank linking. Follow these basics to get the most out of LOG
+            No complex onboarding or bank linking. Follow these basics to get the most out of HUBA
             from day one.
           </p>
         </div>

@@ -65,7 +65,7 @@ export const AuthPage: React.FC = () => {
             Sign Up
           </h1>
           <p className="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
-            Create your LOG account, then download and sign in on the mobile app.
+            Create your HUBA account, then download and sign in on the mobile app.
           </p>
         </div>
 

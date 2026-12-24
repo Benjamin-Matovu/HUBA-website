@@ -50,7 +50,7 @@ export const RatingsSection: React.FC = () => {
     const newReview: Review = {
       id: `rev-${Date.now()}`,
       name: name.trim(),
-      role: role.trim() || 'LOG Community Member',
+      role: role.trim() || 'HUBA Community Member',
       rating,
       tag,
       comment: comment.trim(),
@@ -85,13 +85,13 @@ export const RatingsSection: React.FC = () => {
               Community Ratings
             </span>
             <h2 className="mt-2 font-display text-4xl font-black tracking-tight text-[#0D1117] dark:text-white sm:text-5xl">
-              Rate LOG.{' '}
+              Rate HUBA.{' '}
               <span className="text-slate-400 dark:text-slate-500">Shape what ships next.</span>
             </h2>
           </div>
           <p className="max-w-sm text-sm text-slate-600 dark:text-slate-400">
             Since we aren’t on the app stores yet, this is our official rating board. Share your
-            honest experience with LOG.
+            honest experience with HUBA.
           </p>
         </div>
 
@@ -236,7 +236,7 @@ export const RatingsSection: React.FC = () => {
                 rows={3}
                 value={comment}
                 onChange={(e) => setComment(e.target.value)}
-                placeholder="What do you love about LOG, or what should we improve?"
+                placeholder="What do you love about HUBA, or what should we improve?"
                 className="mt-3 w-full resize-none rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm outline-none transition-colors focus:border-[#2563EB] focus:bg-white dark:border-slate-700 dark:bg-slate-900 dark:text-white"
               />
 
@@ -258,7 +258,7 @@ export const RatingsSection: React.FC = () => {
                     className="mt-3 flex items-center gap-2 rounded-xl bg-emerald-50 px-3.5 py-2.5 text-xs font-semibold text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300"
                   >
                     <CheckCircle2 className="h-4 w-4 shrink-0" />
-                    Thank you! Your rating is now live on the LOG board.
+                    Thank you! Your rating is now live on the HUBA board.
                   </motion.div>
                 )}
               </AnimatePresence>

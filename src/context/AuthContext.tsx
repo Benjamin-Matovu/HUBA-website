@@ -55,7 +55,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const signIn = (email: string) => {
     const cleanEmail = email.trim().toLowerCase();
-    const inferredName = cleanEmail.split('@')[0] || 'LOG Member';
+    const inferredName = cleanEmail.split('@')[0] || 'HUBA Member';
     const prettyName = inferredName.charAt(0).toUpperCase() + inferredName.slice(1);
     persist({
       name: prettyName,

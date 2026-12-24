@@ -7,7 +7,7 @@ interface EarlyAccessModalProps {
   onClose: () => void;
 }
 
-const APK_DOWNLOAD_URL = '/downloads/LOG-v1.0.apk';
+const APK_DOWNLOAD_URL = '/downloads/HUBA-v1.0.apk';
 
 export const EarlyAccessModal: React.FC<EarlyAccessModalProps> = ({ open, onClose }) => {
   const [downloaded, setDownloaded] = useState(false);
@@ -57,10 +57,10 @@ export const EarlyAccessModal: React.FC<EarlyAccessModalProps> = ({ open, onClos
                 Android Direct Build · v1.0.0
               </span>
               <h3 className="mt-3 font-display text-3xl font-black tracking-tight">
-                Download LOG APK
+                Download HUBA APK
               </h3>
               <p className="mt-1 text-xs leading-relaxed text-blue-100/90">
-                Install LOG directly on your Android phone right now while we prepare for Google
+                Install HUBA directly on your Android phone right now while we prepare for Google
                 Play &amp; App Store release.
               </p>
             </div>
@@ -70,12 +70,12 @@ export const EarlyAccessModal: React.FC<EarlyAccessModalProps> = ({ open, onClos
               <div>
                 <a
                   href={APK_DOWNLOAD_URL}
-                  download="LOG-v1.0.apk"
+                  download="HUBA-v1.0.apk"
                   onClick={() => setDownloaded(true)}
                   className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#2563EB] py-3.5 text-sm font-bold text-white shadow-lg shadow-blue-600/25 transition-all hover:bg-[#1D4ED8] active:scale-[0.98]"
                 >
                   <Download className="h-4 w-4" />
-                  Download LOG-v1.0.apk
+                  Download HUBA-v1.0.apk
                 </a>
 
                 <div className="mt-3 flex items-center justify-center gap-4 text-[11px] text-slate-500 dark:text-slate-400">
@@ -106,7 +106,7 @@ export const EarlyAccessModal: React.FC<EarlyAccessModalProps> = ({ open, onClos
               <div className="rounded-2xl border border-slate-100 bg-slate-50 p-4 text-xs dark:border-slate-800 dark:bg-slate-900/60">
                 <p className="font-bold text-[#0D1117] dark:text-white">How to install the APK:</p>
                 <ol className="mt-2 list-decimal space-y-1 pl-4 text-[11px] text-slate-600 dark:text-slate-300">
-                  <li>Tap <strong>Download LOG-v1.0.apk</strong> above.</li>
+                  <li>Tap <strong>Download HUBA-v1.0.apk</strong> above.</li>
                   <li>Open the file from your browser downloads or Files app.</li>
                   <li>Allow install from this source, tap <strong>Install</strong>, and start logging!</li>
                 </ol>

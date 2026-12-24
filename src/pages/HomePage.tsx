@@ -17,13 +17,13 @@ const EXPLORE_CARDS: {
   icon: React.FC<{ className?: string }>;
 }[] = [
   {
-    title: 'How to Use LOG',
+    title: 'How to Use HUBA',
     desc: 'Watch walkthrough videos, inspect real app screenshots, and follow step-by-step instructions.',
     to: '/how-to-use',
     icon: BookOpen,
   },
   {
-    title: 'Rate LOG',
+    title: 'Rate HUBA',
     desc: 'See what early users think and publish your own star rating on our community board.',
     to: '/rate',
     icon: Star,
@@ -56,7 +56,7 @@ export const HomePage: React.FC<HomePageProps> = ({ darkMode, onToggleDark }) =>
           <div className="mb-9 flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
             <div>
               <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#2563EB]">
-                Explore LOG
+                Explore HUBA
               </p>
               <h2 className="mt-2 font-display text-3xl font-extrabold leading-tight tracking-tight text-[#0D1117] dark:text-white sm:text-4xl">
                 Jump straight to{' '}

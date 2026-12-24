@@ -45,12 +45,12 @@
   );
 }
 
-/* LOG app deep navy-to-cobalt gradient matching the real app screenshots */
+/* HUBA app deep navy-to-cobalt gradient matching the real app screenshots */
 .log-app-header {
   background: linear-gradient(180deg, #040e26 0%, #0a2463 52%, #164bb8 100%);
 }
 
-/* LOG stacked glass card gradient */
+/* HUBA stacked glass card gradient */
 .log-blue-card {
   background: linear-gradient(145deg, #74b0f0 0%, #4d91e2 55%, #3778cc 100%);
 }

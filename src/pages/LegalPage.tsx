@@ -28,8 +28,8 @@ export const LegalPage: React.FC = () => {
             </h1>
             <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
               {isTerms
-                ? 'The rules and responsibilities for using the LOG website and mobile application.'
-                : 'How LOG protects your financial data and handles your account information.'}
+                ? 'The rules and responsibilities for using the HUBA website and mobile application.'
+                : 'How HUBA protects your financial data and handles your account information.'}
             </p>
           </div>
           <span className="font-mono text-xs text-slate-400">

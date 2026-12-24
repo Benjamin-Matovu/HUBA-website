@@ -72,7 +72,7 @@ export const InteractiveAppShowcase: React.FC<InteractiveAppShowcaseProps> = ({
   return (
     <section id="showcase" className="relative px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
       <div className="mx-auto max-w-6xl">
-        {/* Swiss Editorial 3-Column Stage (Slava Kornilov inspired + real LOG app UI) */}
+        {/* Swiss Editorial 3-Column Stage (Slava Kornilov inspired + real HUBA app UI) */}
         <div className="grid items-center gap-12 lg:grid-cols-12">
           {/* LEFT EDITORIAL COLUMN — Clear Visual Hierarchy */}
           <motion.div
@@ -98,7 +98,7 @@ export const InteractiveAppShowcase: React.FC<InteractiveAppShowcaseProps> = ({
 
               {/* Level 3: Concise Lead Copy */}
               <p className="mt-4 text-sm font-medium leading-relaxed text-slate-600 dark:text-slate-300">
-                Test the real LOG interface right here before installing.
+                Test the real HUBA interface right here before installing.
               </p>
 
               {/* Level 4: Scannable Action Steps */}
@@ -153,7 +153,7 @@ export const InteractiveAppShowcase: React.FC<InteractiveAppShowcaseProps> = ({
             </div>
           </motion.div>
 
-          {/* CENTER COLUMN: Authentic Interactive LOG Mobile App Mockup */}
+          {/* CENTER COLUMN: Authentic Interactive HUBA Mobile App Mockup */}
           <motion.div
             initial={{ opacity: 0, y: 36 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -168,7 +168,7 @@ export const InteractiveAppShowcase: React.FC<InteractiveAppShowcaseProps> = ({
                   phoneDark ? 'bg-[#04070E] text-white' : 'bg-white text-[#0F172A]'
                 }`}
               >
-                {/* TOP GRADIENT HEADER (Matches LOG real app screenshot!) */}
+                {/* TOP GRADIENT HEADER (Matches HUBA real app screenshot!) */}
                 <div className="log-app-header relative rounded-b-[30px] px-4 pb-5 pt-3 text-white">
                   {/* Status Bar */}
                   <div className="mb-3 flex items-center justify-between px-1 text-[10px] font-semibold text-white/85">
@@ -222,7 +222,7 @@ export const InteractiveAppShowcase: React.FC<InteractiveAppShowcaseProps> = ({
                     </div>
                   </div>
 
-                  {/* Stacked Blue Glass LOG Cards (just like user's screenshot!) */}
+                  {/* Stacked Blue Glass HUBA Cards (just like user's screenshot!) */}
                   <div className="relative mt-5 h-[96px]">
                     <div className="mx-auto h-8 w-[82%] rounded-t-2xl bg-blue-400/20" />
                     <div className="mx-auto -mt-5 h-8 w-[90%] rounded-t-2xl bg-blue-400/35" />
@@ -237,7 +237,7 @@ export const InteractiveAppShowcase: React.FC<InteractiveAppShowcaseProps> = ({
                           <span className="text-white/75">08/32</span>
                         </div>
                         <span className="font-display text-lg font-black italic tracking-wider text-white/95">
-                          LOG
+                          HUBA
                         </span>
                       </div>
                       <div className="flex items-center justify-between text-[10px] text-white/75">
@@ -506,14 +506,14 @@ export const InteractiveAppShowcase: React.FC<InteractiveAppShowcaseProps> = ({
                           type="submit"
                           className="w-full rounded-xl bg-[#2563EB] py-2 text-xs font-bold text-white shadow-md hover:bg-[#1D4ED8]"
                         >
-                          Save to LOG
+                          Save to HUBA
                         </button>
                       </form>
                     </motion.div>
                   )}
                 </AnimatePresence>
 
-                {/* Floating + Action Button (Matches real LOG app!) */}
+                {/* Floating + Action Button (Matches real HUBA app!) */}
                 {activeTab === 'home' && (
                   <motion.button
                     type="button"
@@ -527,7 +527,7 @@ export const InteractiveAppShowcase: React.FC<InteractiveAppShowcaseProps> = ({
                   </motion.button>
                 )}
 
-                {/* Floating Pill Bottom Navigation (Matches real LOG app!) */}
+                {/* Floating Pill Bottom Navigation (Matches real HUBA app!) */}
                 <div className="absolute inset-x-3 bottom-3 z-20">
                   <div
                     className={`flex items-center justify-between rounded-full border px-2 py-1.5 shadow-lg backdrop-blur-md ${
@@ -590,13 +590,13 @@ export const InteractiveAppShowcase: React.FC<InteractiveAppShowcaseProps> = ({
             <div className="space-y-6">
               <div className="rounded-2xl border border-slate-200/80 bg-white/80 p-5 shadow-sm dark:border-slate-800 dark:bg-[#091124]/80">
                 <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#2563EB]">
-                  Why LOG Works
+                  Why HUBA Works
                 </p>
                 <h3 className="mt-1.5 text-base font-bold text-[#0D1117] dark:text-white">
                   One Calm Screen for Every Shilling
                 </h3>
                 <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-                  LOG replaces messy notebooks and cluttered spreadsheets with one clear view of
+                  HUBA replaces messy notebooks and cluttered spreadsheets with one clear view of
                   your balances and spending.
                 </p>
               </div>

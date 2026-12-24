@@ -100,7 +100,7 @@ export async function handleSignupRequest(req, res) {
     if (existing.rowCount > 0) {
       await client.query('ROLLBACK');
       return sendJson(res, 409, {
-        error: 'An account with this email already exists. Open the LOG app to sign in.',
+        error: 'An account with this email already exists. Open the HUBA app to sign in.',
       });
     }
 

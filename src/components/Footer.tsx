@@ -21,7 +21,7 @@ export const Footer: React.FC = () => {
               </svg>
             </span>
             <span className="font-display text-2xl font-black italic tracking-tight text-[#0D1117] dark:text-white">
-              LOG
+              HUBA
             </span>
           </button>
           <p className="mt-2 max-w-xs text-xs leading-relaxed text-slate-500 dark:text-slate-400">
@@ -49,7 +49,7 @@ export const Footer: React.FC = () => {
             How to Use
           </button>
           <button type="button" onClick={() => navigate('/rate')} className="hover:text-[#2563EB]">
-            Rate LOG
+            Rate HUBA
           </button>
           <button type="button" onClick={() => navigate('/help')} className="hover:text-[#2563EB]">
             Help Center
@@ -68,8 +68,8 @@ export const Footer: React.FC = () => {
       </div>
 
       <div className="mx-auto mt-8 flex max-w-6xl flex-col items-center justify-between gap-2 border-t border-slate-100 pt-6 text-[11px] text-slate-400 dark:border-slate-800/70 sm:flex-row">
-        <p>© {new Date().getFullYear()} LOG Finance App. All rights reserved.</p>
-        <p className="font-mono">support@logfinance.app · Kampala, UG</p>
+        <p>© {new Date().getFullYear()} HUBA Finance App. All rights reserved.</p>
+        <p className="font-mono">support@hubafinance.app · Kampala, UG</p>
       </div>
     </footer>
   );

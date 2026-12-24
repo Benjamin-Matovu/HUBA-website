@@ -20,7 +20,7 @@ export const HelpCenterPage: React.FC = () => {
   const handleInquiry = (e: React.FormEvent) => {
     e.preventDefault();
     if (!fullName.trim() || !email.trim() || !message.trim()) return;
-    const ticketId = `LOG-${Math.floor(10000 + Math.random() * 90000)}`;
+    const ticketId = `HUBA-${Math.floor(10000 + Math.random() * 90000)}`;
     setSentTicket(ticketId);
     setFullName('');
     setEmail('');
@@ -47,7 +47,7 @@ export const HelpCenterPage: React.FC = () => {
               <span className="text-slate-400 dark:text-slate-500">you today?</span>
             </h1>
             <p className="mt-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-              Need help installing the LOG APK, signing in with your account, or reporting a bug?
+              Need help installing the HUBA APK, signing in with your account, or reporting a bug?
               Send us an inquiry and our team will get back to you quickly.
             </p>
 
@@ -61,13 +61,13 @@ export const HelpCenterPage: React.FC = () => {
                     Support Email
                   </p>
                   <a
-                    href="mailto:support@logfinance.app"
+                    href="mailto:support@hubafinance.app"
                     className="text-sm font-bold text-[#0D1117] hover:text-[#2563EB] dark:text-white"
                   >
-                    support@logfinance.app
+                    support@hubafinance.app
                   </a>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
-                    Direct replies from the LOG team
+                    Direct replies from the HUBA team
                   </p>
                 </div>
               </div>
@@ -212,7 +212,7 @@ export const HelpCenterPage: React.FC = () => {
                       <div>
                         <p className="font-bold">Ticket #{sentTicket} received</p>
                         <p className="mt-0.5">
-                          Thanks for contacting LOG Help Center about <strong>{topic}</strong>. We
+                          Thanks for contacting HUBA Help Center about <strong>{topic}</strong>. We
                           will reply to your email shortly.
                         </p>
                       </div>

@@ -32,7 +32,7 @@ export const SupportAndLegalSection: React.FC = () => {
   const handleInquiry = (e: React.FormEvent) => {
     e.preventDefault();
     if (!fullName.trim() || !email.trim() || !message.trim()) return;
-    const ticketId = `LOG-${Math.floor(10000 + Math.random() * 90000)}`;
+    const ticketId = `HUBA-${Math.floor(10000 + Math.random() * 90000)}`;
     setSentTicket(ticketId);
     setFullName('');
     setEmail('');
@@ -60,7 +60,7 @@ export const SupportAndLegalSection: React.FC = () => {
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
                 Need help installing the preview build, spotted a bug, or want to suggest a feature
-                for LOG? Reach our customer care team directly.
+                for HUBA? Reach our customer care team directly.
               </p>
 
               <div className="mt-8 space-y-4">
@@ -73,10 +73,10 @@ export const SupportAndLegalSection: React.FC = () => {
                       Support Email
                     </p>
                     <a
-                      href="mailto:support@logfinance.app"
+                      href="mailto:support@hubafinance.app"
                       className="text-sm font-bold text-[#0D1117] hover:text-[#2563EB] dark:text-white"
                     >
-                      support@logfinance.app
+                      support@hubafinance.app
                     </a>
                     <p className="text-xs text-slate-500 dark:text-slate-400">
                       For account help, bugs &amp; inquiries
@@ -205,7 +205,7 @@ export const SupportAndLegalSection: React.FC = () => {
                     className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#2563EB] px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue-600/25 transition-colors hover:bg-[#1D4ED8]"
                   >
                     <Send className="h-4 w-4" />
-                    Send to LOG Customer Care
+                    Send to HUBA Customer Care
                   </motion.button>
 
                   <AnimatePresence>

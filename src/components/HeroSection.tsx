@@ -38,7 +38,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ darkMode, onToggleDark
     >
       {/* Framed Tactile Editorial Hero Stage */}
       <div className="canvas-grain relative mx-auto max-w-6xl overflow-hidden rounded-[28px] border border-slate-200/90 bg-[#F7F8FA] px-5 pb-12 pt-10 shadow-tactile transition-colors duration-500 dark:border-slate-800/90 dark:bg-[#060C1B] sm:px-10 sm:pb-14 sm:pt-12 lg:px-14 lg:pb-16 lg:pt-14">
-        {/* Ambient radial glow in LOG cobalt blue */}
+        {/* Ambient radial glow in HUBA cobalt blue */}
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -top-28 left-1/2 h-80 w-[640px] -translate-x-1/2 rounded-full bg-blue-500/10 blur-3xl dark:bg-blue-600/20"
@@ -56,7 +56,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ darkMode, onToggleDark
             whileHover={{ scale: 1.07, rotate: -10 }}
             whileTap={{ scale: 0.95 }}
             transition={{ type: 'spring', stiffness: 260, damping: 18, delay: 0.25 }}
-            title="Click to toggle LOG Light / Dark Mode"
+            title="Click to toggle HUBA Light / Dark Mode"
             className="group absolute -top-2 right-0 z-30 hidden cursor-pointer items-center rounded-full border-4 border-white bg-gradient-to-r from-[#2563EB] to-[#0A2463] p-1.5 shadow-tactile dark:border-slate-800 dark:from-[#10B981] dark:to-[#059669] sm:right-4 sm:top-2 md:flex"
           >
             <div className="relative flex h-11 w-24 items-center">
@@ -203,7 +203,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ darkMode, onToggleDark
               </motion.span>
             </div>
 
-            {/* Line 3: Accent word in LOG Cobalt Blue + Floating 3-Tile Trust Cluster */}
+            {/* Line 3: Accent word in HUBA Cobalt Blue + Floating 3-Tile Trust Cluster */}
             <div className="relative mt-1 flex items-center justify-center">
               <motion.span
                 initial={{ opacity: 0, y: 30 }}
