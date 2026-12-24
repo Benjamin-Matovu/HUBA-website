@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Subtle paper grain texture for the editorial hero canvas */
+.canvas-grain {
+  background-image: radial-gradient(rgba(10, 36, 99, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.dark .canvas-grain {
+  background-image: radial-gradient(rgba(108, 168, 232, 0.07) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Signature hatched bar pattern inspired by Slava Kornilov's analytics chart */
+.bar-hatched {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(10, 36, 99, 0.22),
+    rgba(10, 36, 99, 0.22) 3px,
+    transparent 3px,
+    transparent 7px
+  );
+}
+
+.dark .bar-hatched {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(108, 168, 232, 0.3),
+    rgba(108, 168, 232, 0.3) 3px,
+    transparent 3px,
+    transparent 7px
+  );
+}
+
+/* LOG app deep navy-to-cobalt gradient matching the real app screenshots */
+.log-app-header {
+  background: linear-gradient(180deg, #040e26 0%, #0a2463 52%, #164bb8 100%);
+}
+
+/* LOG stacked glass card gradient */
+.log-blue-card {
+  background: linear-gradient(145deg, #74b0f0 0%, #4d91e2 55%, #3778cc 100%);
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(37, 99, 235, 0.25);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(37, 99, 235, 0.45);
+}
